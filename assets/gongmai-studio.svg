@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="gm-c1-tile" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="62%" stop-color="#F2F7FF" />
+      <stop offset="100%" stop-color="#E4F0FF" />
+    </linearGradient>
+    <linearGradient id="gm-c1-pulse" x1="5" y1="24" x2="26" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F3D9E" />
+      <stop offset="48%" stop-color="#1D6FE6" />
+      <stop offset="84%" stop-color="#2580FF" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="gm-c1-core" x1="20" y1="6" x2="27" y2="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="48%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <!-- LINKVERO C1 Purified Cloud-White Tile -->
+  <rect x="2" y="2" width="28" height="28" rx="6.5" fill="url(#gm-c1-tile)" stroke="#8BB9FE" stroke-width="1.25" />
+  <!-- Deep Anchor Blue Industrial Rail + Pulse Conduit -->
+  <path
+    d="M6.5 18.5H10.5L13 11.5L16.5 22L19.5 15.5H23.5"
+    stroke="url(#gm-c1-pulse)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Emerald-Mint Signal Core -->
+  <circle cx="23.5" cy="9.5" r="3.4" fill="url(#gm-c1-core)" stroke="#FFFFFF" stroke-width="1.2" />
+</svg>

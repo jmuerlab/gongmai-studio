@@ -1,0 +1,28 @@
+# Gongmai Studio Free Desktop Binary License
+
+Copyright (c) 2026 Shanghai Jiamu Network Technology Co., Ltd. (JMUER / JmuerLab). All rights reserved.
+
+## 1. Free Grant of Use
+
+JMUER grants you a **free, non-exclusive, worldwide, perpetual license** to download, install, and run the unmodified official binary distributions of **Gongmai Studio** (macOS, Windows, and Linux desktop installers) for personal, educational, research, engineering, and commercial industrial commissioning purposes at zero cost.
+
+## 2. Redistribution of Unmodified Installers
+
+You may share or mirror the unmodified official Gongmai Studio installers (for example, inside internal factory/intranet software repositories or offline commissioning kits) provided that:
+- All files remain completely unmodified and match the official SHA256 `checksums.txt`;
+- This license notice and copyright attribution are retained;
+- You do not sell Gongmai Studio as a standalone paid product or misrepresent its origin.
+
+## 3. Proprietary Rights & Restrictions
+
+All source code, underlying Gongmai protocol kernel implementations, and proprietary algorithms embedded in Gongmai Studio binaries remain the exclusive intellectual property of JMUER. Except to the extent expressly permitted by applicable mandatory law, you may not:
+- Reverse engineer, decompile, disassemble, or attempt to extract the proprietary protocol drivers or source code from the compiled binaries;
+- Remove or alter any copyright, trademark, or proprietary notices in the software.
+
+## 4. Privacy & Offline Operation
+
+Gongmai Studio operates strictly locally on your machine and does not collect telemetry or upload your configurations, point tables, packet captures, or network topologies to remote servers.
+
+## 5. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL JMUER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE IN INDUSTRIAL OR PRODUCTION ENVIRONMENTS. ALWAYS VERIFY FIELD SAFETY BEFORE UNLOCKING WRITE OPERATIONS ON LIVE EQUIPMENT.
