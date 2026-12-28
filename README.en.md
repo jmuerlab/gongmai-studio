@@ -63,8 +63,8 @@ Download the installer for your OS from [GitHub Releases](https://github.com/jmu
 
 | OS | Architecture | Format | Quick Install |
 | :--- | :---: | :---: | :--- |
-| **macOS** | Apple Silicon (`arm64`) / Intel (`amd64`) | `.dmg` / `.app.zip` | Drag **Gongmai Studio.app** to `Applications`. If Gatekeeper prompts on first launch, run `xattr -dr com.apple.quarantine "/Applications/Gongmai Studio.app"` |
-| **Windows** | x64 (`amd64`) / ARM64 (`arm64`) | `.zip` | Extract and run `powershell -ExecutionPolicy Bypass -File .\Install-Gongmai-Studio.ps1 -Launch` (no admin required), or double-click `gongmai-studio.exe` directly |
+| **macOS** | Apple Silicon (`arm64`) / Intel (`amd64`) | `.dmg` | Drag **Gongmai Studio.app** to `Applications`. If Gatekeeper prompts on first launch, run `xattr -dr com.apple.quarantine "/Applications/Gongmai Studio.app"` |
+| **Windows** | x64 (`amd64`) / ARM64 (`arm64`) | `-setup.exe` | Run `-setup.exe` installer wizard (no admin required; supports seamless in-place upgrades preserving local config DB and `/S` silent deployment) |
 | **Linux** | x64 (`amd64`) / ARM64 (`arm64`) | `.deb` / `.tar.gz` | Debian/Ubuntu/UOS/Kylin: `sudo dpkg -i gongmai-studio_*_linux_amd64.deb`; Other distros: extract `.tar.gz` and run `./install.sh` (or `sudo ./install.sh`) |
 
 ---

@@ -63,8 +63,8 @@
 
 | 操作系统 | 架构 | 安装包格式 | 安装与启动方式 |
 | :--- | :---: | :---: | :--- |
-| **macOS** | Apple Silicon (`arm64`) / Intel (`amd64`) | `.dmg` / `.app.zip` | 打开 `.dmg` 将 **Gongmai Studio.app** 拖入 `Applications`；首次若遇 Gatekeeper 提示请执行 `xattr -dr com.apple.quarantine "/Applications/Gongmai Studio.app"` 后双击启动 |
-| **Windows** | x64 (`amd64`) / ARM64 (`arm64`) | `.zip`（含免管理员安装脚本） | 解压后运行 `powershell -ExecutionPolicy Bypass -File .\Install-Gongmai-Studio.ps1 -Launch` 自动创建桌面快捷方式；或直接双击 `gongmai-studio.exe` 绿色运行 |
+| **macOS** | Apple Silicon (`arm64`) / Intel (`amd64`) | `.dmg` | 打开 `.dmg` 将 **Gongmai Studio.app** 拖入 `Applications`；首次若遇 Gatekeeper 提示请执行 `xattr -dr com.apple.quarantine "/Applications/Gongmai Studio.app"` 后双击启动 |
+| **Windows** | x64 (`amd64`) / ARM64 (`arm64`) | `-setup.exe` | 双击 `-setup.exe` 运行品牌安装向导（免管理员权限，支持旧版无损覆盖升级并自动保留本地配置，支持 `/S` 静默部署） |
 | **Linux** | x64 (`amd64`) / ARM64 (`arm64`) | `.deb` / `.tar.gz` | Ubuntu / Debian / 统信 UOS / 麒麟执行 `sudo dpkg -i gongmai-studio_*_linux_amd64.deb`；其他发行版解压 `.tar.gz` 后执行 `./install.sh`（免 sudo）或 `sudo ./install.sh` |
 
 ### SHA256 完整性校验
